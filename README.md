@@ -15,6 +15,9 @@ EIP-8130 defines a new transaction type and onchain system contract that togethe
 | `AccountConfiguration` | System contract for owner authorization, account creation, and change sequencing |
 | `DefaultAccount` | Default wallet implementation auto-delegated to EOAs |
 | `DefaultHighRateAccount` | Wallet variant that blocks ETH transfers when locked for higher mempool rate limits |
+| `UpgradeableAccount` | Upgradeable account implementation |
+| `UpgradeableProxy` | Proxy contract for upgradeable accounts |
+| `BackwardCompatibleERC4337Account` | ERC-4337 backward compatible account implementation |
 
 ### Verifiers
 
